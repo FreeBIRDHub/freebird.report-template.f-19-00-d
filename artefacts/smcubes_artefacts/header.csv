@@ -1,0 +1,19 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_19.00.d.dp_X0010,F_19.00.d.dp,X,0010,Gross carrying amount / nominal amount of exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d.dp_Y0340,F_19.00.d.dp,Y,0340,Loan commitments given,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0010,F_19.00.d,X,0010,Gross carrying amount / nominal amount of exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0020,F_19.00.d,X,0020,Performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0030,F_19.00.d,X,0030,Instruments with modifications in their terms and conditions,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0040,F_19.00.d,X,0040,Refinancing,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0050,F_19.00.d,X,0050,of which: Performing forborne exposures under probation reclassified from non-performing,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0060,F_19.00.d,X,0060,Non-performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0070,F_19.00.d,X,0070,Instruments with modifications in their terms and conditions,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0080,F_19.00.d,X,0080,Refinancing,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0090,F_19.00.d,X,0090,of which: Defaulted,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0100,F_19.00.d,X,0100,of which: Impaired,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0110,F_19.00.d,X,0110,of which: Forbearance of exposures non-performing prior to forbearance,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0168,F_19.00.d,X,0168,Maximum amount of the collateral or guarantee that can be considered,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0169,F_19.00.d,X,0169,Collateral received and financial guarantees received,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0170,F_19.00.d,X,0170,Collateral received on exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_X0175,F_19.00.d,X,0175,Of which: Collateral  received on non-performing exposures with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_19.00.d_Y0340,F_19.00.d,Y,0340,Loan commitments given,2026-03-01,9999-12-31
